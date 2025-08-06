@@ -11,13 +11,13 @@
 
   Aclaración: no hacer `swipl pengines_server/run.pl` porque algunas referencias luego no funcionan.
 
-  La primera vez que se ejecute el run.pl se pedirá definir un username y un password para acceder a la consola web admin del servidor, elegir cualquiera (por ejemplo, username: 'lcc' y password: 'lccdcic'), pero no dejar vacíos.
+  La primera vez que se ejecute el run.pl se pedirá definir un username y un password para acceder a la consola web admin del servidor, elegir cualquiera (por ejemplo, username: 'Juan' y password: 'Hola123'), pero no dejar vacíos.
 
 - El servidor escuchará en http://localhost:3030
 
 - Ir a http://localhost:3030/admin/server.html para ver la consola web admin.
 
-- La carpeta `pengines-master/apps/proylcc` contiene el código prolog del tic tac toe. Cada vez que se modifica este código es necesario bajar y volver a levantar el servidor para que se reflejen los cambios.
+- La carpeta `pengines-master/apps/proylcc` contiene el código prolog del M2Blocks. Cada vez que se modifica este código es necesario bajar y volver a levantar el servidor para que se reflejen los cambios.
 
 ### Setup y ejecución de la aplicación React
 
@@ -27,7 +27,7 @@
 
   `npm install` 
 
-  en el directorio del proyecto (`tic-tac-toe`) para instalar las dependencias (librerías)
+  en el directorio del proyecto (`M2Blocks`) para instalar las dependencias (librerías)
 localmente, en la carpeta `node_modules`.
 
 - Ejecutar
